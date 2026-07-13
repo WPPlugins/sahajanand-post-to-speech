@@ -5,7 +5,7 @@ Tags: audio, text-to-speech, gutenberg, speech, blog
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,8 +85,9 @@ Yes. Browser mode needs no special server software. API mode only requires `wp_r
 == Screenshots ==
 
 1. Sahajanand Post To Speech block in the editor with post content preview
-2. Plugin settings — browser and API mode options
-3. Frontend audio player embedded in a post
+2. Block settings — browser and API mode options
+3. Plugin Settings page Preview
+4. Block settings — Custom Post Content preview
 
 == Changelog ==
 
